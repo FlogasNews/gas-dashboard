@@ -1,0 +1,3 @@
+cd 'I:\Trading\FlogasNews\Daily_Image'
+
+
